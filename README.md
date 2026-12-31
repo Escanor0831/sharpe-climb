@@ -63,7 +63,7 @@ nine times in ten at 0.30; a whole new strategy needs a true gain of about 1.7. 
   must beat the margin c = max(0.10, 5% of the head's Sharpe ratio when that is above 0) by 4.25 standard errors.
   - That is the one-sided test at α = 1e-4, its critical value checked: Student's t at 255 degrees of freedom is
     3.77, and the house's calibration raised it to 4.25 so the false-accept rate holds on the generator's own paths.
-    - The standard error is Ledoit–Wolf's delta method, with the paths as independent clusters.
+  - The standard error is Ledoit–Wolf's delta method, with the paths as independent clusters.
   - A head that loses asks only the 0.10. A head whose Sharpe ratio is beyond ±25 asks 6.5 standard errors.
 - **It survives double costs.** Δ̂ is still above 0 with every cost doubled. If you trade more than 1.5× the head,
   you must pass the whole test at double costs.
@@ -96,10 +96,10 @@ samples, for a reason that holds across the market's regimes, is the kind that c
 ## Files
 
 - `strategy/`: the strategy, the seeded PRNG (`prng.js`) and the universe's symbols (`universe.js`).
-- `tools/engine.mjs`: the market model, the figures and the paired test, shared with the check.- `tools/backtest.mjs`: the in-sample backtester.
+- `tools/engine.mjs`: the market model, the figures and the paired test, shared with the check.
+- `tools/backtest.mjs`: the in-sample backtester.
 - `tools/run.mjs`, `tools/host.mjs`, `tools/synthetic.mjs`, `tools/verify.mjs`, `tools/verify-tree.mjs`, `tools/gate/`:
   the check itself, as the desk runs it.
 - `data/samples/`: the public sample paths.
 - `DESIGN.md`: the contract.
 - `NOTICE.md`: where the data comes from.
-
